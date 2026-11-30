@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey there, I'm Krishna Jaiswal 👋
+# Hey there, I'm Krishna Jaiswal
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=619B7B&center=true&vCenter=true&width=600&lines=Full-Stack+%26+3D+Interactive+Developer;Building+BillBaato;Learning+JavaScript%2C+one+step+at+a+time;From+Vasai%2C+Maharashtra)](https://git.io/typing-svg)
 
@@ -16,11 +16,11 @@
 
 ## About Me
 
-- 🎓 **BSc IT (Distance Learning)** at AISECT University, Hazaribagh (2026–2029)
-- 💻 First-year student learning full-stack development, one skill at a time — currently JavaScript
-- 🚀 Building **BillBaato**, an app to split bills with friends and settle up easily
-- ☕ I also run the website for **Star's Cafe**, Nalasopara East
-- 🌱 I believe in learning by building real projects, not just watching tutorials
+- **BSc IT (Distance Learning)** at AISECT University, Hazaribagh (2026–2029)
+- First-year student learning full-stack development, one skill at a time - currently JavaScript
+- Building **BillBaato**, an app to split bills with friends and settle up easily
+- I also run the website for **Star's Cafe**, Nalasopara East
+- I believe in learning by building real projects, not just watching tutorials
 
 ---
 
@@ -43,7 +43,7 @@
 
 </div>
 
-> Currently learning: JavaScript · Next up: Git, React, Node.js, databases, auth, and deployment
+> Currently learning: JavaScript · Next up: MongoDB, TypeScript, Next.js, and JWT/auth
 
 ---
 
@@ -53,9 +53,11 @@
 | --- | --- | --- |
 | **BillBaato** | Split bills with friends, scan receipts with AI, settle up | [Live site](https://resonant-meringue-a8c62c.netlify.app/) · [Code](https://github.com/krishnajais466/billbaato) |
 | **Star's Cafe** | Website for Star's Cafe, Nalasopara East | [Live site](https://stars-cafe-order-online.netlify.app/) · [Code](https://github.com/krishnajais466/stars-cafe-website) |
-| **Vibe Checker** | Check the vibe — a fun interactive web app | [Live site](https://vibee-checker.netlify.app/) |
+| **Vibe Checker** | Check the vibe - a fun interactive web app | [Live site](https://vibee-checker.netlify.app/) |
 | **StudySwap** | Study resource sharing app (CareerSwami approved) | [Code](https://github.com/krishnajais466/studyswap) |
 | **Smart Roster** | Roster management system for teams | [Live site](https://smart-roster-management-system.netlify.app/) |
+| **Aashi ka Dhaba** | 3D restaurant booking demo | [Live site](https://3d-restaurant-booking.vercel.app/) · [Code](https://github.com/krishnajais466/3d-restaurant-booking) |
+| **Portfolio** | My personal portfolio site | [Live site](https://portfolio-vasai.netlify.app/) · [Code](https://github.com/krishnajais466/portfolio-krishna) |
 
 ---
 
