@@ -51,13 +51,15 @@
 
 | Project | What it does | Live |
 | --- | --- | --- |
-| **BillBaato** | Split bills with friends, scan receipts with AI, settle up | [Live site](https://resonant-meringue-a8c62c.netlify.app/) · [Code](https://github.com/krishnajais466/billbaato) |
-| **Star's Cafe** | Website for Star's Cafe, Nalasopara East | [Live site](https://stars-cafe-order-online.netlify.app/) · [Code](https://github.com/krishnajais466/stars-cafe-website) |
-| **Vibe Checker** | Check the vibe - a fun interactive web app | [Live site](https://vibee-checker.netlify.app/) |
+| **BillBaato** | Split bills with friends, scan receipts with AI, settle up | [Live site](https://billbaato-redesign.vercel.app/) · [Code](https://github.com/krishnajais466/billbaato) |
+| **Star's Cafe** | Website for Star's Cafe, Nalasopara East | [Live site](https://stars-cafe-website.vercel.app/) · [Code](https://github.com/krishnajais466/stars-cafe-website) |
+| **Vibe Checker** | Check the vibe - a fun interactive web app | [Live site](https://vibe-checker-tau.vercel.app/) |
 | **StudySwap** | Study resource sharing app (CareerSwami approved) | [Code](https://github.com/krishnajais466/studyswap) |
-| **Smart Roster** | Roster management system for teams | [Live site](https://smart-roster-management-system.netlify.app/) |
+| **Smart Roster** | Roster management system for teams | [Live site](https://smart-roster-management-system-beta.vercel.app/) |
 | **Aashi ka Dhaba** | 3D restaurant booking demo | [Live site](https://3d-restaurant-booking.vercel.app/) · [Code](https://github.com/krishnajais466/3d-restaurant-booking) |
-| **Portfolio** | My personal portfolio site | [Live site](https://portfolio-vasai.netlify.app/) · [Code](https://github.com/krishnajais466/portfolio-krishna) |
+| **Star's Cafe Loyalty Card Manager** | Owner-only loyalty stamps and WhatsApp reminders for cafe customers | [Live site](https://stars-cafe-loyalty-card-krishna-jaiswal.vercel.app/) · [Code](https://github.com/krishnajais466/stars-cafe-loyalty-card) |
+| **Daily JavaScript** | One small JavaScript practice file pushed every day | [Code](https://github.com/krishnajais466/daily-javascript) |
+| **Portfolio** | My personal portfolio site | [Live site](https://portfolio-vasai.vercel.app/) · [Code](https://github.com/krishnajais466/portfolio-krishna) |
 
 ---
 
@@ -90,7 +92,7 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Krishna%20Jaiswal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-jaiswal-it/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-krishnajaiswal.dev-619B7B?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-vasai.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-krishnajaiswal.dev-619B7B?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-vasai.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-krishnajais466-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishnajais466)
 [![Email](https://img.shields.io/badge/Email-krishnajaiswal.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krishnajaiswal.dev@gmail.com)
 
