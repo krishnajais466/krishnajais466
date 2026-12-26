@@ -67,11 +67,7 @@
 
 <div align="center">
 
-![Krishna's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=krishnajais466&show_icons=true&theme=dark&hide_border=true&count_private=true)
-
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=krishnajais466&theme=dark&hide_border=true&currStreakLabel=619B7B)
-
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=krishnajais466&layout=compact&theme=dark&hide_border=true)
 
 </div>
 
